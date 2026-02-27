@@ -1,0 +1,11 @@
+const age = 16;
+console.log(age);
+const name = "Dima";
+console.log(name);
+const isStudent = false;
+console.log(isStudent);
+let myNumber = 5;
+myNumber += 10;
+console.log(myNumber);
+const myNull = null;
+console.log(myNull);
